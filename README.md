@@ -23,10 +23,29 @@
 
 ### 🛠️ What I build
 
-- 📱 **Native iOS apps** — SwiftUI, Swift 6.2, iOS 26, custom Redux architecture
-- 🧩 **Modular SPM packages** — feature-isolated, testable, scalable
-- ⚙️ **Vapor backends** — OpenAPI-first, type-safe Swift on the server
-- 🚀 **Indie products** — DiceTales, Markr, Evanthium & more
+- 📱 **Native iOS apps**: SwiftUI, Swift 6.4, iOS 27, custom Redux architecture
+- 🧩 **Modular SPM packages**: feature-isolated, testable, scalable
+- ⚙️ **Vapor backends**: OpenAPI-first, type-safe Swift on the server
+- 🚀 **Indie products**: DiceTales, Markr, Evanthium, HRC Collector & more
+
+#### 📲 On the App Store
+
+<table>
+  <tr>
+    <td align="center" width="120">
+      <a href="https://apps.apple.com/app/id6478500774"><img src="assets/apps/dicetales.png" width="64" height="64" alt="DiceTales app icon"><br><sub><b>DiceTales</b></sub></a><br><sub>Story dice game</sub>
+    </td>
+    <td align="center" width="120">
+      <a href="https://apps.apple.com/app/id6752721249"><img src="assets/apps/markr.png" width="64" height="64" alt="Markr app icon"><br><sub><b>Markr</b></sub></a><br><sub>Save places</sub>
+    </td>
+    <td align="center" width="120">
+      <a href="https://apps.apple.com/app/id6758009361"><img src="assets/apps/evanthium.png" width="64" height="64" alt="Evanthium app icon"><br><sub><b>Evanthium</b></sub></a><br><sub>Location AR game</sub>
+    </td>
+    <td align="center" width="120">
+      <a href="https://apps.apple.com/app/id6772866132"><img src="assets/apps/hrc-collector.png" width="64" height="64" alt="HRC Collector app icon"><br><sub><b>HRC Collector</b></sub></a><br><sub>Cafe passport</sub>
+    </td>
+  </tr>
+</table>
 
 <!-- DE: Native iOS-Apps · modulare SPM-Pakete · Vapor-Backends · eigene Indie-Produkte -->
 
