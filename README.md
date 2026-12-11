@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://eirias.github.io/">🌐 Portfolio</a> ·
   <a href="https://itropical-live-solutions.com">🏝️ ITropical</a> ·
-  <a href="https://www.linkedin.com/in/sebastian-volling-9955a982/">💼 LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/sebastian-volling/">💼 LinkedIn</a> ·
   <a href="mailto:sebastian.volling@gmail.com">✉️ Email</a>
 </p>
 
